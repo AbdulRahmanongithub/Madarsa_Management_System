@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "NQoY+5sSIDHCb3Jx08BCtG+uShzGwGQJg3y4BdM1+qI=",
+  "Source": "MMSAPI",
+  "BasePath": "_content/MMSAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
