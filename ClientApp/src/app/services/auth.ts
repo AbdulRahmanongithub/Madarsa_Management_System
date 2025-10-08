@@ -12,8 +12,7 @@ export class Auth {
   private apiUrl = 'https://localhost:7020/api/auth/login'; // Change if different
   
   constructor(private http: HttpClient) { }
-  
-  login(data: { username: string; password: string }): Observable<any> {
+  login(data: { loginID: string; password: string }): Observable<any> {
     return this.http.post(`${this.apiUrl}`, data);
   }
 }

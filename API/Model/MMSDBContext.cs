@@ -10,5 +10,6 @@ namespace MMSAPI.Model
         }
 
         public DbSet<Student> Student { get; set; }
+        public DbSet<Auth> loginMaster { get; set; }
     }
 }

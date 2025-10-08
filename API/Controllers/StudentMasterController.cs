@@ -12,7 +12,7 @@ namespace MMSAPI.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
-    [EnableCors("allowCors")]
+    //[EnableCors("allowCors")]
     public class StudentMasterController : ControllerBase
     {
         private readonly MMSDBContext _context;
