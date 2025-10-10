@@ -22,18 +22,31 @@ export class Login {
 
   onSubmit() {
     const data = { loginID: this.loginID, password: this.password };
+
     this.authService.login(data).subscribe({
       next: (res: any) => {
-        alert('Login success!');
-        // Save token or user data
+
+        // Save token and user info in local storage
         localStorage.setItem('token', res.token);
         localStorage.setItem('user', JSON.stringify(res.user));
-        // Redirect to Home
-        this.router.navigate(['/home']);
+        localStorage.setItem('role', res.user.role);
+        alert('Login success!');
+
+
+        // Role-based redirection
+        const role = res.user.role?.toLowerCase();
+
+        if (role === 'admin') {
+          this.router.navigate(['/admin']);
+        } else if (role === 'teacher') {
+          this.router.navigate(['/teacher']);
+        } else {
+          this.router.navigate(['/home']);
+        }
       },
       error: () => {
-         this.errorMessage = 'Invalid username or password' 
-        }
+        this.errorMessage = 'Invalid username or password'
+      }
     });
   }
 }

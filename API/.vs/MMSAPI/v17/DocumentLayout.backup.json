@@ -7,12 +7,28 @@
       "RelativeMoniker": "D:0:0:{1BE0C69A-ECCB-4888-9BDD-A6BA4A93CA66}|MMSAPI.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1BE0C69A-ECCB-4888-9BDD-A6BA4A93CA66}|MMSAPI.csproj|d:\\project\\2025\\softwares\\madarsa_management_system\\api\\model\\auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1BE0C69A-ECCB-4888-9BDD-A6BA4A93CA66}|MMSAPI.csproj|solutionrelative:model\\auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1BE0C69A-ECCB-4888-9BDD-A6BA4A93CA66}|MMSAPI.csproj|d:\\project\\2025\\softwares\\madarsa_management_system\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1BE0C69A-ECCB-4888-9BDD-A6BA4A93CA66}|MMSAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BE0C69A-ECCB-4888-9BDD-A6BA4A93CA66}|MMSAPI.csproj|d:\\project\\2025\\softwares\\madarsa_management_system\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BE0C69A-ECCB-4888-9BDD-A6BA4A93CA66}|MMSAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BE0C69A-ECCB-4888-9BDD-A6BA4A93CA66}|MMSAPI.csproj|d:\\project\\2025\\softwares\\madarsa_management_system\\api\\mmsapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1BE0C69A-ECCB-4888-9BDD-A6BA4A93CA66}|MMSAPI.csproj|solutionrelative:mmsapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BE0C69A-ECCB-4888-9BDD-A6BA4A93CA66}|MMSAPI.csproj|d:\\project\\2025\\softwares\\madarsa_management_system\\api\\model\\usertype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BE0C69A-ECCB-4888-9BDD-A6BA4A93CA66}|MMSAPI.csproj|solutionrelative:model\\usertype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1BE0C69A-ECCB-4888-9BDD-A6BA4A93CA66}|MMSAPI.csproj|d:\\project\\2025\\softwares\\madarsa_management_system\\api\\model\\mmsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1BE0C69A-ECCB-4888-9BDD-A6BA4A93CA66}|MMSAPI.csproj|solutionrelative:model\\mmsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BE0C69A-ECCB-4888-9BDD-A6BA4A93CA66}|MMSAPI.csproj|d:\\project\\2025\\softwares\\madarsa_management_system\\api\\model\\auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BE0C69A-ECCB-4888-9BDD-A6BA4A93CA66}|MMSAPI.csproj|solutionrelative:model\\auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1BE0C69A-ECCB-4888-9BDD-A6BA4A93CA66}|MMSAPI.csproj|d:\\project\\2025\\softwares\\madarsa_management_system\\api\\controllers\\studentmastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -21,14 +37,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{1BE0C69A-ECCB-4888-9BDD-A6BA4A93CA66}|MMSAPI.csproj|d:\\project\\2025\\softwares\\madarsa_management_system\\api\\model\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1BE0C69A-ECCB-4888-9BDD-A6BA4A93CA66}|MMSAPI.csproj|solutionrelative:model\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1BE0C69A-ECCB-4888-9BDD-A6BA4A93CA66}|MMSAPI.csproj|d:\\project\\2025\\softwares\\madarsa_management_system\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1BE0C69A-ECCB-4888-9BDD-A6BA4A93CA66}|MMSAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1BE0C69A-ECCB-4888-9BDD-A6BA4A93CA66}|MMSAPI.csproj|d:\\project\\2025\\softwares\\madarsa_management_system\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{1BE0C69A-ECCB-4888-9BDD-A6BA4A93CA66}|MMSAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,7 +46,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 10,
+          "SelectedChildIndex": 12,
           "Children": [
             {
               "$type": "Bookmark",
@@ -62,19 +70,46 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 3,
+              "Title": "MMSAPI",
+              "DocumentMoniker": "D:\\Project\\2025\\Softwares\\Madarsa_Management_System\\API\\MMSAPI.csproj",
+              "RelativeDocumentMoniker": "MMSAPI.csproj",
+              "ToolTip": "D:\\Project\\2025\\Softwares\\Madarsa_Management_System\\API\\MMSAPI.csproj",
+              "RelativeToolTip": "MMSAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-10T18:22:38.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserType.cs",
+              "DocumentMoniker": "D:\\Project\\2025\\Softwares\\Madarsa_Management_System\\API\\Model\\UserType.cs",
+              "RelativeDocumentMoniker": "Model\\UserType.cs",
+              "ToolTip": "D:\\Project\\2025\\Softwares\\Madarsa_Management_System\\API\\Model\\UserType.cs",
+              "RelativeToolTip": "Model\\UserType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T18:17:01.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\Project\\2025\\Softwares\\Madarsa_Management_System\\API\\appsettings.json",
               "RelativeDocumentMoniker": "appsettings.json",
               "ToolTip": "D:\\Project\\2025\\Softwares\\Madarsa_Management_System\\API\\appsettings.json",
               "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-10-08T16:27:02.075Z"
+              "WhenOpened": "2025-10-08T16:27:02.075Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 8,
               "Title": "Student.cs",
               "DocumentMoniker": "D:\\Project\\2025\\Softwares\\Madarsa_Management_System\\API\\Model\\Student.cs",
               "RelativeDocumentMoniker": "Model\\Student.cs",
@@ -82,11 +117,12 @@
               "RelativeToolTip": "Model\\Student.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-08T15:42:27.046Z"
+              "WhenOpened": "2025-10-08T15:42:27.046Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 7,
               "Title": "StudentMasterController.cs",
               "DocumentMoniker": "D:\\Project\\2025\\Softwares\\Madarsa_Management_System\\API\\Controllers\\StudentMasterController.cs",
               "RelativeDocumentMoniker": "Controllers\\StudentMasterController.cs",
@@ -94,29 +130,31 @@
               "RelativeToolTip": "Controllers\\StudentMasterController.cs",
               "ViewState": "AgIAAFgAAAAAAAAAAAAUwGoAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-08T15:42:34.936Z"
+              "WhenOpened": "2025-10-08T15:42:34.936Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "MMSDBContext.cs",
               "DocumentMoniker": "D:\\Project\\2025\\Softwares\\Madarsa_Management_System\\API\\Model\\MMSDBContext.cs",
               "RelativeDocumentMoniker": "Model\\MMSDBContext.cs",
               "ToolTip": "D:\\Project\\2025\\Softwares\\Madarsa_Management_System\\API\\Model\\MMSDBContext.cs",
               "RelativeToolTip": "Model\\MMSDBContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-08T15:42:25.844Z"
+              "WhenOpened": "2025-10-08T15:42:25.844Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 6,
               "Title": "Auth.cs",
               "DocumentMoniker": "D:\\Project\\2025\\Softwares\\Madarsa_Management_System\\API\\Model\\Auth.cs",
               "RelativeDocumentMoniker": "Model\\Auth.cs",
               "ToolTip": "D:\\Project\\2025\\Softwares\\Madarsa_Management_System\\API\\Model\\Auth.cs",
               "RelativeToolTip": "Model\\Auth.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-08T15:41:50.327Z",
               "EditorCaption": ""
@@ -129,22 +167,23 @@
               "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
               "ToolTip": "D:\\Project\\2025\\Softwares\\Madarsa_Management_System\\API\\Controllers\\AuthController.cs",
               "RelativeToolTip": "Controllers\\AuthController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAATAAAAAAAAAA==",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAuwIsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-07T17:11:42.528Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\Project\\2025\\Softwares\\Madarsa_Management_System\\API\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "D:\\Project\\2025\\Softwares\\Madarsa_Management_System\\API\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAzAAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAQwBMAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-06T16:36:38.757Z"
+              "WhenOpened": "2025-10-06T16:36:38.757Z",
+              "EditorCaption": ""
             }
           ]
         }

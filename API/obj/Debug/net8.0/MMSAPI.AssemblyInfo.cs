@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MMSAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5afe1dc9da2624efeb60c7e406d412c75cebd06a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+03bbb17cc3552808aca91881a2fa4c077b76d864")]
 [assembly: System.Reflection.AssemblyProductAttribute("MMSAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MMSAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

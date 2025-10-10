@@ -265,3 +265,4 @@ D:\Project\2025\Softwares\Madarsa_Management_System\API\obj\Debug\net8.0\refint\
 D:\Project\2025\Softwares\Madarsa_Management_System\API\obj\Debug\net8.0\MMSAPI.pdb
 D:\Project\2025\Softwares\Madarsa_Management_System\API\obj\Debug\net8.0\MMSAPI.genruntimeconfig.cache
 D:\Project\2025\Softwares\Madarsa_Management_System\API\obj\Debug\net8.0\ref\MMSAPI.dll
+D:\Project\2025\Softwares\Madarsa_Management_System\API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
